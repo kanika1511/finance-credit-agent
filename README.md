@@ -1,3 +1,8 @@
+https://drive.google.com/file/d/1FnUSPn7F9ysdK7Nf1R1of-zJuBwxtuP8/view?usp=drive_link : DEMO VIDEO
+https://drive.google.com/file/d/1BjtNJzprMQ1nblbiqxY0QibkiEhmLnjg/view?usp=drive_link : Presentation link
+
+
+
 # 💰 Finance Credit Follow-Up Email Agent
 
 > **AI Enablement Internship — Task 2**  
