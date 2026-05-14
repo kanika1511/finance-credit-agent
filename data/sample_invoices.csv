@@ -1,0 +1,13 @@
+invoice_no,client_name,client_company,amount,currency,due_date,contact_email,follow_up_count,notes
+INV-2026-001,Rajesh Kapoor,TechNova Solutions Pvt. Ltd.,45000,INR,2026-05-10,rajesh.kapoor@technova.in,0,Q2 consulting services
+INV-2026-002,Priya Sharma,GreenLeaf Organics,128500,INR,2026-05-03,priya@greenleaforganics.com,1,Annual supply contract
+INV-2026-003,Amit Verma,CloudStack Systems,72000,INR,2026-04-28,amit.verma@cloudstack.io,0,Cloud infrastructure setup
+INV-2026-004,Sneha Patel,DataMinds Analytics,95000,INR,2026-04-22,sneha.p@dataminds.co.in,2,ML model deployment
+INV-2026-005,Vikram Singh,SteelForge Industries,315000,INR,2026-04-18,vikram@steelforge.com,3,Q1 raw materials
+INV-2026-006,Ananya Reddy,PixelCraft Studios,55000,INR,2026-05-06,ananya.r@pixelcraft.in,1,Brand design package
+INV-2026-007,Karthik Nair,OceanBlue Logistics,187000,INR,2026-04-10,karthik.nair@oceanblue.co,4,Shipping contract - overdue
+INV-2026-008,Meera Joshi,FreshBite Foods,42000,INR,2026-05-12,meera.j@freshbite.in,0,Monthly catering invoice
+INV-2026-009,Rohan Gupta,ByteWave Technologies,230000,INR,2026-04-20,rohan.gupta@bytewave.com,2,Software license renewal
+INV-2026-010,Divya Menon,AuraWell Health,68000,INR,2026-05-14,divya@aurawell.in,0,Wellness program Q2 - not yet due
+INV-2026-011,Suresh Iyer,PrimeAuto Parts,410000,INR,2026-03-28,suresh.iyer@primeauto.com,4,Bulk parts order - critical
+INV-2026-012,Neha Bansal,ClearView Optics,35500,INR,2026-05-09,neha.b@clearviewoptics.in,0,Lab equipment maintenance

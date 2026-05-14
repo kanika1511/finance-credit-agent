@@ -1,0 +1,26 @@
+# =============================================================================
+# Finance Credit Follow-Up Email Agent — Dependencies
+# =============================================================================
+
+# LLM & Agent Framework
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
+langchain-core>=0.2.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Structured Output
+pydantic>=2.0.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# UI Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Logging & Utilities
+rich>=13.0.0
+tabulate>=0.9.0
